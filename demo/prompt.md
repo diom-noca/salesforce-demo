@@ -1,0 +1,1 @@
+Create a public page that shows a sample Salesforce opportunity list. Prefill three fictional opportunities: Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a stage. Changing a stage downloads an updated record. Do not connect a live Salesforce account. No login.

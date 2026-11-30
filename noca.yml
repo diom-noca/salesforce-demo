@@ -1,0 +1,50 @@
+repo: salesforce-demo
+title: Show a sample Salesforce opportunity list
+github: https://github.com/diom-noca/salesforce-demo
+pages: https://diom-noca.github.io/salesforce-demo/
+one_liner: A prompt builds a public page with three fictional Salesforce opportunities, and a download when a stage changes.
+product: Salesforce Integration
+product_url: https://noca.ai/integrations/salesforce/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=salesforce-demo
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=salesforce-demo
+sample_href:
+topics:
+  - salesforce
+  - crm
+  - integration
+  - no-code
+  - workflow-automation
+related:
+  products:
+    - name: Salesforce Integration
+      url: https://noca.ai/integrations/salesforce/
+    - name: Salesforce MCP Server
+      url: https://noca.ai/mcp/salesforce/
+    - name: Integration Platform
+      url: https://noca.ai/integration-automation/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+  solution:
+    name: Quote-to-cash automation
+    url: https://noca.ai/solutions/quote-to-cash/
+  customer:
+    name: Nayax
+    url: https://noca.ai/customers/nayax/
+  comparison:
+    name: Noca vs Zapier
+    url: https://noca.ai/compare/noca-vs-zapier/
+faqs:
+  - q: Where is the live demo?
+    a: A public view URL is added here after the opportunity page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+  - q: Does this demo connect to a live Salesforce account?
+    a: No. It uses three fictional opportunities so the demo does not need a Salesforce sandbox. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
+  - q: What should happen when a stage changes?
+    a: The page should download an updated opportunity record. A dialog with only Done is not enough for this demo.
+  - q: Can I run Salesforce actions from Claude or ChatGPT?
+    a: Yes, through the Noca MCP Server Salesforce tools, once a real connection exists. Do not paste a workspace URL or a Salesforce token into this repo.
+  - q: Why is there no Salesforce API script?
+    a: A local script would not show the Noca Salesforce integration. The published page is the demo. A live account can replace the sample opportunities later.
+  - q: How is this different from the monday.com demo?
+    a: The monday.com demo shows board items and statuses. This demo shows Salesforce opportunities and stages, using fictional data.

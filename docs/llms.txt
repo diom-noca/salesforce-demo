@@ -1,0 +1,7 @@
+# Show a sample Salesforce opportunity list
+
+A prompt builds a public page with three fictional Salesforce opportunities, and a download when a stage changes.
+
+Product: https://noca.ai/integrations/salesforce/
+Source: https://github.com/diom-noca/salesforce-demo
+Organization: https://noca.ai/llms.txt
