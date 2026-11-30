@@ -6,7 +6,7 @@ The [Salesforce integration](https://noca.ai/integrations/salesforce/) connects 
 
 The list has three fictional opportunities: Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a stage. Changing a stage downloads an updated record. It does not sign in to a live Salesforce account.
 
-There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
+Open the live page at https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33.
 
 ## Flow
 
@@ -18,9 +18,9 @@ flowchart LR
 
 ## Quick start
 
-1. Read the prompt below.
-2. Paste it into Noca and publish the page.
-3. Change one stage and download the record.
+1. Open the live demo: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33
+2. Change one stage and download the record.
+3. To rebuild it, paste the prompt below into Noca.
 4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=salesforce-demo).
 
 ## The exact prompt
@@ -31,13 +31,13 @@ Create a public page that shows a sample Salesforce opportunity list. Prefill th
 
 ## How it works
 
-The prompt asks for the opportunity list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the Salesforce API. A real Salesforce connection can replace the sample opportunities after the page works. When you publish the view URL, that link becomes the live demo.
+The prompt asks for the opportunity list, not a live connection. Noca builds the page from the fictional records. This repository stores the prompt and the product links. It does not call the Salesforce API. A real Salesforce connection can replace the sample opportunities after the page works. The published view link above is the live demo.
 
 ## FAQ
 
 ### Where is the live demo?
 
-A public view URL is added here after the opportunity page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+Open the live page linked in this repo. It shows the fictional Salesforce opportunities and does not connect to a live account.
 
 ### Does this demo connect to a live Salesforce account?
 

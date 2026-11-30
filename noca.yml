@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/salesforce-demo/
 one_liner: A prompt builds a public page with three fictional Salesforce opportunities, and a download when a stage changes.
 product: Salesforce Integration
 product_url: https://noca.ai/integrations/salesforce/
-demo_url:
+demo_url: https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=salesforce-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=salesforce-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the opportunity page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live page linked in this repo. It shows the fictional Salesforce opportunities and does not connect to a live account.
   - q: Does this demo connect to a live Salesforce account?
     a: No. It uses three fictional opportunities so the demo does not need a Salesforce sandbox. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a stage changes?
