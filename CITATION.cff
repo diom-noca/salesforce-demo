@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Show a sample Salesforce opportunity list"
+title: "Salesforce: update an opportunity stage and download the record"
 message: "If you cite this demo, please use the metadata below."
 type: software
 authors:

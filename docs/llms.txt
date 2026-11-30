@@ -1,4 +1,4 @@
-# Show a sample Salesforce opportunity list
+# Salesforce: update an opportunity stage and download the record
 
 A prompt builds a public page with three fictional Salesforce opportunities, and a download when a stage changes.
 

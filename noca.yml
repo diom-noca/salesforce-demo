@@ -1,5 +1,5 @@
 repo: salesforce-demo
-title: Show a sample Salesforce opportunity list
+title: Salesforce: update an opportunity stage and download the record
 github: https://github.com/diom-noca/salesforce-demo
 pages: https://diom-noca.github.io/salesforce-demo/
 one_liner: A prompt builds a public page with three fictional Salesforce opportunities, and a download when a stage changes.

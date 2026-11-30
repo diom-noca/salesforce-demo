@@ -1,4 +1,4 @@
-# Show a sample Salesforce opportunity list
+# Salesforce: update an opportunity stage and download the record
 
 The [Salesforce integration](https://noca.ai/integrations/salesforce/) connects Noca to Salesforce records and workflows. This demo is a public page with a fictional opportunity list. The same connection can be used from Claude or ChatGPT through the [Salesforce MCP server](https://noca.ai/mcp/salesforce/).
 
